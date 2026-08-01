@@ -36,6 +36,8 @@ These providers offer ongoing free access with rate-limited quotas that never ex
 | [NVIDIA NIM](https://build.nvidia.com/explore/discover) | 40 RPM | — | — | — | Llama 4 Scout, DeepSeek-R1, various open-source models (phone verification required) |
 | [Z.AI (GLM)](https://z.ai/) | ~1 req/s | ~1,000 RPD (Flash tier) | Varies by model | Free (Flash tier) | GLM-4.5-Flash, GLM-4.7-Flash |
 
+| [Yingsuan AI](https://yingsuan.top/api.html) | 5 RPM | 100 trial calls | — | 3 permanent-free models + 100 trial calls | DeepSeek V4 Flash, GLM-4-Flash, Qwen2.5-7B |
+
 ### 💰 Renewable Credits
 
 These providers give you credits that renew periodically.
